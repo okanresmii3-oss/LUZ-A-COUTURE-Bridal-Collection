@@ -7,8 +7,9 @@ index.html
 </head>
 <body style="text-align:center; font-family:serif;">
 
-  <h1>LUZİA COUTURE</h1>
-  <p>Zarafetin imzası</p>
+  <h1 style="letter-spacing:6px; font-weight:normal;">LUZİA COUTURE</h1>
+  <p style="font-style:italic; opacity:0.8;">Zarafetin imzası</p>
+
 
   <p>
     Özel tasarım gelinlikler<br>
